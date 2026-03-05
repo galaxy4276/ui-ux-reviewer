@@ -2,6 +2,8 @@
 
 > Analyze UI/UX quality against 4 authoritative standards and get actionable improvement suggestions.
 
+**English** | [한국어](./README.ko.md)
+
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-Plugin-7A4AE2?style=flat-square)](https://github.com/anthropics/claude-code)
 [![Version](https://img.shields.io/badge/version-1.0.0-blue?style=flat-square)](https://github.com/galaxy4276/ui-ux-reviewer/releases)
 [![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
