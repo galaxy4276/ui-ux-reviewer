@@ -1,8 +1,10 @@
-# UI/UX Reviewer — Claude Code Skill
+# UI/UX Reviewer — Claude Code Plugin
 
-> UI/UX 품질을 **4대 권위 기준**으로 분석하고 개선안을 제안하는 Claude Code 스킬
+> UI/UX 품질을 **4대 권위 기준**으로 분석하고 개선안을 제안하는 Claude Code 플러그인
 
-[![Claude Code](https://img.shields.io/badge/Claude%20Code-Skill-7A4AE2?style=flat-square)](https://github.com/anthropics/claude-code)
+[![Claude Code](https://img.shields.io/badge/Claude%20Code-Plugin-7A4AE2?style=flat-square)](https://github.com/anthropics/claude-code)
+[![Version](https://img.shields.io/badge/version-1.0.0-blue?style=flat-square)](https://github.com/galaxy4276/ui-ux-reviewer/releases)
+[![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
 
 ---
 
@@ -19,7 +21,16 @@
 
 ## 설치
 
-### 방법 1: 스크립트 (권장)
+### 방법 1: Claude Code 마켓플레이스 (권장)
+
+Claude Code에서 다음 명령어를 실행하세요:
+
+```
+/plugin marketplace add galaxy4276/ui-ux-reviewer
+/plugin install ui-ux-reviewer@ui-ux-skills
+```
+
+### 방법 2: 스크립트 (레거시 standalone)
 
 ```bash
 git clone https://github.com/galaxy4276/ui-ux-reviewer.git
@@ -27,21 +38,11 @@ cd ui-ux-reviewer
 bash install.sh
 ```
 
-### 방법 2: 수동
-
-```bash
-mkdir -p ~/.claude/skills/ui-ux-reviewer/references
-cp SKILL.md ~/.claude/skills/ui-ux-reviewer/
-cp references/*.md ~/.claude/skills/ui-ux-reviewer/references/
-```
-
-Claude Code를 재시작하면 스킬이 활성화됩니다.
-
 ---
 
 ## 사용법
 
-Claude Code에서 아래 트리거 중 하나를 입력하면 자동으로 스킬이 실행됩니다:
+설치 후 Claude Code에서 아래 트리거 중 하나를 입력하세요:
 
 ```
 UX 리뷰해줘
@@ -94,13 +95,18 @@ HIG 기준으로 확인해줘
 
 ```
 ui-ux-reviewer/
-├── SKILL.md                    # 메인 스킬 정의
-├── references/
-│   ├── nngroup.md              # NNg 10 Heuristics 상세
-│   ├── laws-of-ux.md           # Laws of UX 상세
-│   ├── apple-hig.md            # Apple HIG 모바일 가이드
-│   └── wcag.md                 # WCAG 접근성 체크리스트
-├── install.sh                  # 자동 설치 스크립트
+├── .claude-plugin/
+│   ├── plugin.json             # Claude Code 플러그인 메타데이터
+│   └── marketplace.json        # 마켓플레이스 카탈로그
+├── skills/
+│   └── ui-ux-reviewer/
+│       ├── SKILL.md            # 스킬 정의
+│       └── references/
+│           ├── nngroup.md      # NNg 10 Heuristics 상세
+│           ├── laws-of-ux.md   # Laws of UX 상세
+│           ├── apple-hig.md    # Apple HIG 모바일 가이드
+│           └── wcag.md         # WCAG 접근성 체크리스트
+├── install.sh                  # 레거시 수동 설치 스크립트
 └── README.md
 ```
 
@@ -108,7 +114,7 @@ ui-ux-reviewer/
 
 ## Claude Code란?
 
-[Claude Code](https://github.com/anthropics/claude-code)는 Anthropic의 공식 CLI로, 스킬(Skill) 시스템을 통해 도메인 특화 지식과 워크플로우를 확장할 수 있습니다.
+[Claude Code](https://github.com/anthropics/claude-code)는 Anthropic의 공식 CLI입니다. 플러그인 시스템을 통해 도메인 특화 지식과 워크플로우를 확장할 수 있습니다.
 
 ---
 

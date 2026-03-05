@@ -1,0 +1,12 @@
+{
+  "name": "ui-ux-reviewer",
+  "description": "UI/UX 품질을 NNg 10 Heuristics, Laws of UX, Apple HIG, WCAG 4대 권위 기준으로 분석하고 개선안을 제안하는 스킬. React Native / 모바일 / 웹 컴포넌트 코드 또는 화면 설명을 입력받아 근거 기반 UX 평가와 구체적인 수정 방향을 제시한다.",
+  "version": "1.0.0",
+  "author": {
+    "name": "galaxy4276"
+  },
+  "homepage": "https://github.com/galaxy4276/ui-ux-reviewer",
+  "repository": "https://github.com/galaxy4276/ui-ux-reviewer",
+  "license": "MIT",
+  "keywords": ["ux", "ui", "accessibility", "react-native", "mobile", "design", "wcag", "heuristics"]
+}

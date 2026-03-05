@@ -1,0 +1,26 @@
+{
+  "name": "ui-ux-skills",
+  "owner": {
+    "name": "galaxy4276",
+    "email": ""
+  },
+  "metadata": {
+    "description": "UI/UX 리뷰 스킬 마켓플레이스 - 4대 권위 기준(NNg, Laws of UX, Apple HIG, WCAG) 기반 분석",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "ui-ux-reviewer",
+      "source": "./",
+      "description": "UI/UX 품질을 NNg 10 Heuristics, Laws of UX, Apple HIG, WCAG 4대 기준으로 분석하는 스킬",
+      "version": "1.0.0",
+      "author": {
+        "name": "galaxy4276"
+      },
+      "homepage": "https://github.com/galaxy4276/ui-ux-reviewer",
+      "repository": "https://github.com/galaxy4276/ui-ux-reviewer",
+      "license": "MIT",
+      "keywords": ["ux", "ui", "accessibility", "react-native", "mobile", "design"]
+    }
+  ]
+}
